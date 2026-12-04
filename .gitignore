@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Do not commit the full raw transaction file
+data/ecommerce-transactions-raw.csv
+data/ecommerce-transactions-cleaned.csv

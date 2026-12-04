@@ -1,0 +1,3 @@
+step,before,after,affected,decision
+Deduplicate transaction_id,2030000,2000000,30000,Kept first record per transaction_id.
+Cleaning complete,2030000,2000000,30000,Standardised text/types; added anomaly flags and derived fields.
